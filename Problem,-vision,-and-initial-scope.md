@@ -1,3 +1,12 @@
+### The problems we’re looking to solve: 
+
+* Equipping local mappers to help organize in their area and own the OSM data in their area
+* Encouraging editors to contribute on-the-ground, local knowledge to OSM
+* Integrated error and quality checking of features being added in real-time; enable workflow for reviewing, editing, or responding
+* Getting to data model completeness after remote mapping
+
+### Vision
+
 HOT is looking to collaborate on the development of applications that enables organizations to effectively facilitate and crowdsource the collection of specific thematic features into OpenStreetMap, for a specific geographical area (Area of Interest, or AOI). 
 
 Focus on enabling local mapping organizers to facilitate local mapping. 
