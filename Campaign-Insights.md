@@ -15,4 +15,6 @@ Insights Functions may offer the insights gained in the following ways:
 
 ## Data Provider
 
+The Insights Function data is sourced from a Data Provider. The purpose of the data provider is to aggregate queries to third party sources. These queries will be cached for a reasonable amount of time (current thinking is 15 mins) The insights functions then draw this data.
+
 ## Reference Implementation
