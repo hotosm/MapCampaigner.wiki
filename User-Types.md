@@ -6,9 +6,9 @@ Users authenticate using their OSM identity. Once a user is identified, their OS
 
 Users who are not logged in will still be able to view the active campaigns as well as campaign details (Unknown: How many of these details?)
 
-# Administrator Users
+# OSM Users
 
-These users able to create new Campaigns. During the Campaign creation process, the Administrator User selects various users to be Campaign Managers. 
+All OSM Users are currently allowed to start a campaign.
 
 # Campaign Manager User
 
