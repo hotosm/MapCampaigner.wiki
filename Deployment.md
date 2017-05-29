@@ -12,3 +12,25 @@ make run
 ```
 
 And then you can visit http://0.0.0.0:64000
+
+## Manual Install For Development
+
+Clone the repo:
+```
+git clone git@github.com:hotosm/field-campaigner.git
+```
+
+Then setup a venv:
+```
+cd field-campaigner
+virtualenv venv
+source venv/bin/activate
+pip install -r requirements.txt
+```
+
+Now run it:
+```
+python runserver.py
+```
+
+And then visit http://127.0.0.1:5000/
