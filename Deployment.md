@@ -2,10 +2,19 @@
 
 This will install an osm-reporter container and then run the application with the source code from flask_project mounted into the osm-reporter container.
 
+Makes sure have docker-compose installed
 ```
-sudo apt-get install python-pip git
+sudo apt-get install python-pip
 sudo pip install docker-compose
+```
+
+Clone the repo:
+```
 git clone git@github.com:hotosm/field-campaigner.git
+```
+
+Run the docker container:
+```
 cd field-campaigner
 cd deployment
 make run
