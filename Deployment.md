@@ -2,7 +2,7 @@
 
 This will install an osm-reporter container and then run the application with the source code from flask_project mounted into the osm-reporter container.
 
-Makes sure have docker-compose installed
+Makes sure to have docker-compose installed
 ```
 sudo apt-get install python-pip
 sudo pip install docker-compose
