@@ -1,4 +1,4 @@
-There are two sources data that field-campaigner use.
+These Data Providers have been implemented so far.
 
 ### 1. Overpass Provider
 
