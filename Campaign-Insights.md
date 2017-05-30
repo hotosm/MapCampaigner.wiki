@@ -21,5 +21,5 @@ The Insights Function data is sourced from a Data Provider. The purpose of the d
 Implementation of insight function can be looked at [here](https://github.com/hotosm/field-campaigner/blob/develop/flask_project/campaign_manager/insights_functions/upload_coverage.py) and for data provider in [here](https://github.com/hotosm/field-campaigner/blob/develop/flask_project/campaign_manager/data_providers/shapefile_provider.py)
 
 here is the page for more details:
-[Data Provider](https://github.com/hotosm/field-campaigner/wiki/Data-Provider)
+[Data Provider](https://github.com/hotosm/field-campaigner/wiki/Data-Provider) and
 [Insights Function](https://github.com/hotosm/field-campaigner/wiki/Insights-Function)
