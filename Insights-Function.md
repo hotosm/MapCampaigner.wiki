@@ -3,7 +3,7 @@ Insights function is a specific function that handled data that will be shown. D
 ### Creating it's UI
 Insight function is just a class that processing data from Data Provider and show it when it's needed. For showing it, we need html template that can be shown on campaign dashboard.
 To do it:
-1. Go to [here](https://github.com/hotosm/field-campaigner/tree/develop/flask_project/campaign_manager/templates/campaign_widget/ui)
+1. Go to [template folder](https://github.com/hotosm/field-campaigner/tree/develop/flask_project/campaign_manager/templates/campaign_widget/ui)
 2. Create new html that will render whatever we one. 
 3. For example for [showing completeness of osm features ](https://github.com/hotosm/field-campaigner/blob/develop/flask_project/campaign_manager/templates/campaign_widget/ui/feature_completeness.html)
 4. Use data to be used for rendering. Data is automatically received from insight function. (Details is in next point)
