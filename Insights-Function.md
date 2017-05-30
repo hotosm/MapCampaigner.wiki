@@ -1,5 +1,22 @@
 Insights function is a specific function that handled data that will be shown. During the Campaign creation process, Insight Functions are selected and configured to the needs of the Campaign. An example of an insight may be: "How many buildings have been mapped during the campaign?". The Insights Functions should be configurable so in our example, the underlying Insights Function might be: "Count features mapped" and the parameters may be "building".
 
+## Insight Functions
+There are insights functions that provided for now.
+
+### 1. Count Feature
+This insight function has purpose for showing pie chart and counting by feature type. For example, for building, it will count how many feature by it's type (hospital, school, etc)
+
+### 2. Feature Attribute Completeness
+This function will show in percentage, showing what feature that has attributes that defined in form. On the form, fill attribute input with desired attributes that need to be looked.
+For example:
+- `name=` : it will check all of feature that has name in it, and count how many has name and how many doesn't. 
+- `name=Center` : it will check all of feature that has name in it, and count how many has name is 'Center' and how many doesn't. 
+- `name=Center;building=hospital` : it will check all of feature that has name and building in it, and count how many has name is Center and building is hospital and how many doesn't. 
+This function will show in percentage of how many feature that fullfill the attributes and how many doesn't. And it also shows details of these features in table that directed to osm.
+
+### 3. Upload Coverage
+This function is handling coverage for campaing. It will ask for uploading coverage in shapefile and also showing it on dashboard. 
+
 ## Creating insight function
 Creating insight function is not hard, but a little bit tricky because format data from insights function should be same with it's template. The step for creating one is create it's UI, and then create it's function class. But we could use existing UI for it.
 
