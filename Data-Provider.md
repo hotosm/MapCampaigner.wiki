@@ -4,7 +4,7 @@ These Data Providers have been implemented so far.
 
 Here is the [module](https://github.com/hotosm/field-campaigner/blob/develop/flask_project/campaign_manager/data_providers/overpass_provider.py)
 
-This data is provided by overpass, to query from overpass api these parameters are used: 
+This data provider access data from Overpass, to query the Overpass API the following parameters are used: 
 * Feature : the type of feature to extract e.g. buildings, roads, highway, etc.
 * Polygon : polygon of the area 
 
@@ -23,10 +23,10 @@ relation
 (._;>;);out body;
 ```
 
-The result will be in json format and will be used in insight function, visit http://wiki.openstreetmap.org/wiki/Overpass_API/Overpass_API_by_Example to know more about overpass api. 
+The result will be in JSON format and will be used in insight function, visit http://wiki.openstreetmap.org/wiki/Overpass_API/Overpass_API_by_Example to know more about Overpass API. 
 
 ### 2. Shapefile Provider
 
 Here is the [module](https://github.com/hotosm/field-campaigner/blob/develop/flask_project/campaign_manager/data_providers/shapefile_provider.py)
 
-Shapefile provider is used for getting shapefile by absolute path, getting it's file and converting to geojson. This provider is used for campaign-coverage in the mean time.
+Shapefile provider is used for getting shapefile by absolute path, getting its file and converting to geoJSON. This provider is used currently being used by the campaign-coverage insights function.
