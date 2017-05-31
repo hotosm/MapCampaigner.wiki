@@ -17,6 +17,7 @@ Run the docker container:
 ```
 cd field-campaigner
 cd deployment
+make build
 make run
 ```
 
