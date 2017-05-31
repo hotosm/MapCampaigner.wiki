@@ -17,6 +17,9 @@ This function will show in percentage of how many feature that fullfill the attr
 ### 3. Upload Coverage
 This function is handling coverage for campaing. It will ask for uploading coverage in shapefile and also showing it on dashboard. 
 
+### 4. OSMCHA error
+This function is showing changeset error from osmcha within geometry of campaing. But because osmcha needs bbox instead polygon, some of data can be out of campaign.
+
 ## Creating insight function
 Creating insight function is not hard, but a little bit tricky because format data from insights function should be same with it's template. The step for creating one is create it's UI, and then create it's function class. But we could use existing UI for it.
 
