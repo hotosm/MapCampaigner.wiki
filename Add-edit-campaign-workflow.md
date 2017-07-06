@@ -2,7 +2,7 @@
 ## Always visible
 ![General](http://mashastudio.net/1-WorkFlow-general.png)
 ### Top
-* **Campaign status**, which can be always changed using the dropdown. Indicators: active campaign - green, inactive campaign - gray, remote mapping - blue.
+* **Campaign status**, This image is wrong, since it is not a dropdown. The indicator is set based on what the user has filled in up until this point. Indicators: active campaign - green, inactive campaign - gray, remote mapping - blue.
 
 ![dropdown](http://mashastudio.net/dropdown.png)
 
@@ -31,6 +31,7 @@ Manager can create AIO using map tools or by loading the shape file
 
 ## Split/edit AOI
 
+This should be a separate view _after_ the remote mapping view.
 ![edit AOI](http://mashastudio.net/3-WorkFlow-updateAOI.png)
 
 * Manager can edit AOI using map tool or by loading the shape file.
