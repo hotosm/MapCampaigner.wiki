@@ -34,6 +34,19 @@ and wait the deployment
 
 then you can visit http://0.0.0.0:64000
 
+# Field campaigner data post setup
+Field campaigner will make commit and push automatically for everytimes campaign is saved. But, we need to do a couple of things.
+```
+1. Do `docker exec -it osmreporter_web /bin/bash`
+2. `cd ~/.ssh`
+3. `cat id_rsa.pub`
+4. copy the result
+5. Go to https://github.com/hotosm/field-campaigner-data/settings/keys
+6. Add key, create title and paste ssh result key
+7. Don't forget to check `Allow write access`
+```
+and data is ready to go to commit/push automatically
+
 # Manual Install For Development
 
 Clone the repo:
