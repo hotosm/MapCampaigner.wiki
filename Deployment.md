@@ -1,5 +1,6 @@
-# Docker Install
+# Docker installation
 
+## Install docker
 This will install an osm-reporter container and then run the application with the source code from flask_project mounted into the osm-reporter container.
 
 Makes sure to have docker-compose installed
@@ -8,11 +9,19 @@ sudo apt-get install python-pip
 sudo pip install docker-compose
 ```
 
+## Get project code
 Clone the repo:
 ```
 git clone git@github.com:hotosm/field-campaigner.git
 ```
 
+## Preparing data
+Clone the data repo:
+```
+git clone https://github.com/hotosm/field-campaigner-data.git
+```
+
+## Run project
 Run the docker container:
 ```
 cd field-campaigner
@@ -20,14 +29,20 @@ cd deployment
 make build
 make run
 ```
+when make run, it will ask data folder to be used. Please input path of folder data that we cloned before (see [this](https://github.com/hotosm/field-campaigner/wiki/Deployment/_edit#preparing-data))
+and wait the deployment
 
-And then you can visit http://0.0.0.0:64000
+then you can visit http://0.0.0.0:64000
 
 # Manual Install For Development
 
 Clone the repo:
 ```
 git clone git@github.com:hotosm/field-campaigner.git
+```
+Clone the data repo:
+```
+git clone https://github.com/hotosm/field-campaigner-data.git
 ```
 
 Then setup a venv:
@@ -36,6 +51,7 @@ cd field-campaigner
 virtualenv venv
 source venv/bin/activate
 pip install -r requirements.txt
+export DATA_FOLDER=<path folder data repo that we cloned before>
 ```
 
 Now run it:
