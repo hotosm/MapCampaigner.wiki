@@ -24,17 +24,17 @@ Here is the format:
     "campaign_status":"start/finish",
     "coverage":{
         "last_uploader":"uploader",
-        "last_uploaded":"last date of uploaded",
-        "geojson":"Geojson of coverage."
+        "last_uploaded":"last date uploaded",
+        "geojson":"geojson of coverage."
     },
     "dashboard_settings":"setting of the dashboard based on user's preference",
-    "description":"description of campaign",
+    "description":"description of the campaign",
     "edited_at":"date of last edited",
-    "edited_by":"edited by",
-    "end_date":"end of date of campaign",
+    "edited_by":"user who edited the campaign",
+    "end_date":"end date of the campaign",
     "geometry":"AOI of campaign in geojson",
-    "map_type":"type of may that want to used on detail",
-    "name":"name of campaign",
+    "map_type":"type of map that user may use on details page",
+    "name":"name of the campaign",
     "remote_projects":[],
     "selected_functions":{
         "function-1":{
@@ -140,7 +140,7 @@ Here is the format:
          "type": "Bank"
          }
     },
-    "start_date":"start date of campaign",
+    "start_date":"start date of the campaign",
     "types": {
         "type-1": {
             "type": "Health facilities", 
