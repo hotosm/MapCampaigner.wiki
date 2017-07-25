@@ -27,7 +27,7 @@ Here is the format:
         "last_uploaded":"last date of uploaded",
         "geojson":"Geojson of coverage."
     },
-    "dashboard_settings":"setting of the dashboard that want to be used",
+    "dashboard_settings":"setting of the dashboard based on user's preference",
     "description":"description of campaign",
     "edited_at":"date of last edited",
     "edited_by":"edited by",
