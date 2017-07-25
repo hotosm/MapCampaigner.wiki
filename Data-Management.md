@@ -144,18 +144,18 @@ Here is the format:
     "types": {
         "type-1": {
             "type": "Health facilities", 
-            "tags": ["name", "amenity", "opening_hours", "bed_count", "addr:city", "addr:street", "addr:housenumber",    
-                    "description"]
+            "tags": ["name", "amenity", "opening_hours", "bed_count", "addr:city", 
+                    "addr:street", "addr:housenumber", "description"]
            }, 
         "type-2": {
              "type": "Educational Facilities", 
-             "tags": ["name", "amenity", "opening_hours", "addr:city", "addr:street", "addr:housenumber", 
-                     "description"]
+             "tags": ["name", "amenity", "opening_hours", "addr:city", "addr:street", 
+                     "addr:housenumber", "description"]
              }, 
          "type-3": {
               "type": "Bank", 
-              "tags": ["amenity", "name", "operator", "opening_hours", "addr:city", "addr:street", "addr:housenumber", 
-                      "description"]
+              "tags": ["amenity", "name", "operator", "opening_hours", "addr:city", 
+                      "addr:street", "addr:housenumber", "description"]
              }
      },
     "uploader":"uploader",
