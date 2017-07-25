@@ -19,74 +19,145 @@ Campaign is used for save our campaign. The filename is uuid of campaign. It is 
 Here is the format:
 ```json
 {
-    "campaign_creator": "creator",
+    "campaign_creator": "creator of the campaign",
     "campaign_managers":["manager1","manager2"],
-    "campaign_status":"Start",
+    "campaign_status":"start/finish",
     "coverage":{
         "last_uploader":"uploader",
         "last_uploaded":"last date of uploaded",
         "geojson":"Geojson of coverage."
     }
-    "dashboard_settings":"Dashboard setting that want to be used",
-    "description":"Description of campaign",
-    "edited_at":"Date of last edited",
-    "edited_by":"Edited by",
-    "end_date":"End of date of campaign",
+    "dashboard_settings":"setting of the dashboard that want to be used",
+    "description":"description of campaign",
+    "edited_at":"date of last edited",
+    "edited_by":"edited by",
+    "end_date":"end of date of campaign",
     "geometry":"AOI of campaign in geojson",
     "map_type":"type of may that want to used on detail",
-    "name":"Name of campaign",
+    "name":"name of campaign",
     "remote_projects":[],
     "selected_functions":{
         "function-1":{
-            "function":"CountFeature",
-            "category":"quality-function",
-            "feature":"amenity=cafe",
-            "attributes":"",
-            "type":"Cafe"
+            "function":"FeatureAttributeCompleteness,
+            "feature": "amenity=clinic,doctors,hospital", 
+            "attributes": {
+                "name": [], 
+                "amenity": ["clinic", "doctors", "hospital"], 
+                "opening_hours": [], 
+                "bed_count": [], 
+                "addr:city": [], 
+                "addr:street": [], 
+                "addr:housenumber": [], 
+                "description": []
+                }, 
+            "type": "Health facilities"
         },
         "function-2":{
-            "function":"FeatureAttributeCompleteness",
-            "category":"quality-function",
-            "feature":"amenity=cafe",
-            "attributes":"",
-            "type":"Cafe"
+            "function":"CountFeature",
+            "feature": "amenity=clinic,doctors,hospital", 
+            "attributes": {
+                "name": [], 
+                "amenity": ["clinic", "doctors", "hospital"], 
+                "opening_hours": [], 
+                "bed_count": [], 
+                "addr:city": [], 
+                "addr:street": [], 
+                "addr:housenumber": [], 
+                "description": []
+               }, 
+            "type": "Health facilities"
         },
         "function-3":{
-            "function":"UploadCoverage",
-            "category":"coverage-function",
-            "feature":"",
-            "attributes":"",
-            "type":""
+            "function": "MapperEngagement", 
+            "feature": "amenity=clinic,doctors,hospital", 
+            "attributes": {
+                "name": [], 
+                "amenity": ["clinic", "doctors", "hospital"], 
+                "opening_hours": [], 
+                "bed_count": [], 
+                "addr:city": [], 
+                "addr:street": [], 
+                "addr:housenumber": [], 
+                "description": [] 
+                }, 
+            "type": "Health facilities"
         },
         "function-4":{
-            "function":"OsmchaChangesets",
-            "category":"error-function",
-            "feature":"",
-            "attributes":"",
-            "type":""
+            "function": "FeatureAttributeCompleteness", 
+            "feature": "amenity=college,kindergarten,school,university", 
+            "attributes": {
+                "name": [], 
+                "amenity": ["college", "kindergarten", "school", "university"], 
+                "opening_hours": [], 
+                "addr:city": [], 
+                "addr:street": [], 
+                "addr:housenumber": [], 
+                "description": [] 
+               }, 
+            "type": "Educational Facilities"
         },
         "function-5":{
-            "function":"OsmchaFeatures",
-            "category":"error-function",
-            "feature":"",
-            "attributes":"",
-            "type":""
+            "function": "CountFeature", 
+            "feature": "amenity=college,kindergarten,school,university", 
+            "attributes": {
+                "name": [], 
+                "amenity": ["college", "kindergarten", "school", "university"], 
+                "opening_hours": [], 
+                "addr:city": [], 
+                "addr:street": [], 
+                "addr:housenumber": [], 
+                "description": []
+               }, 
+            "type": "Educational Facilities"
         },
         "function-6":{
-            "function":"MapperEngagement",
-            "category":"engagement-function",
-            "feature":"amenity=cafe",
-            "attributes":"",
-            "type":"Cafe"
-        }
+            "function": "MapperEngagement", 
+            "feature": "amenity=college,kindergarten,school,university", 
+            "attributes": {
+                "name": [], 
+                "amenity": ["college", "kindergarten", "school", "university"], 
+                "opening_hours": [], 
+                "addr:city": [], 
+                "addr:street": [], 
+                "addr:housenumber": [], 
+                "description": []
+               }, 
+           "type": "Educational Facilities"
+        },
+         "function-7": {
+             "function": "FeatureAttributeCompleteness", 
+             "feature": "amenity=bank,banking_agent", 
+             "attributes": {
+                 "amenity": ["bank", "banking_agent"], 
+                 "name": [], 
+                 "operator": [], 
+                 "opening_hours": [], 
+                 "addr:city": [],  
+                 "addr:street": [], 
+                 "addr:housenumber": [], 
+                 "description": []
+                }, 
+         "type": "Bank"
+         }
     },
-    "start_date":"Start date of campaign",
-    "types":{
-        "type-1":{
-            "type":"Cafe",
-            "tags":[]
-        }
-    },
+    "start_date":"start date of campaign",
+    "types": {
+        "type-1": {
+            "type": "Health facilities", 
+            "tags": ["name", "amenity", "opening_hours", "bed_count", "addr:city", "addr:street", "addr:housenumber",    
+                    "description"]
+           }, 
+        "type-2": {
+             "type": "Educational Facilities", 
+             "tags": ["name", "amenity", "opening_hours", "addr:city", "addr:street", "addr:housenumber", 
+                     "description"]
+             }, 
+         "type-3": {
+              "type": "Bank", 
+              "tags": ["amenity", "name", "operator", "opening_hours", "addr:city", "addr:street", "addr:housenumber", 
+                      "description"]
+             }
+     },
     "uploader":"uploader",
     "uuid":"should be save with filename",
     "version":3
