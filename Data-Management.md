@@ -33,6 +33,7 @@ Here is the format:
     "edited_by":"user who edited the campaign",
     "end_date":"end date of the campaign",
     "geometry":"AOI of campaign in geojson",
+    "link_to_omk": "link to omk (true/false)",
     "map_type":"type of map that user may use on details page",
     "name":"name of the campaign",
     "remote_projects":[],
