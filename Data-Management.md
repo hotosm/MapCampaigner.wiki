@@ -124,10 +124,10 @@ Here is the format:
                }, 
            "type": "Educational Facilities"
         },
-         "function-7": {
-             "function": "FeatureAttributeCompleteness", 
-             "feature": "amenity=bank,banking_agent", 
-             "attributes": {
+        "function-7": {
+            "function": "FeatureAttributeCompleteness", 
+            "feature": "amenity=bank,banking_agent", 
+            "attributes": {
                  "amenity": ["bank", "banking_agent"], 
                  "name": [], 
                  "operator": [], 
@@ -137,7 +137,7 @@ Here is the format:
                  "addr:housenumber": [], 
                  "description": []
                 }, 
-         "type": "Bank"
+             "type": "Bank"
          }
     },
     "start_date":"start date of the campaign",
