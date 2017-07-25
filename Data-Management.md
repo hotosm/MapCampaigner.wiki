@@ -26,7 +26,7 @@ Here is the format:
         "last_uploader":"uploader",
         "last_uploaded":"last date of uploaded",
         "geojson":"Geojson of coverage."
-    }
+    },
     "dashboard_settings":"setting of the dashboard that want to be used",
     "description":"description of campaign",
     "edited_at":"date of last edited",
@@ -38,7 +38,7 @@ Here is the format:
     "remote_projects":[],
     "selected_functions":{
         "function-1":{
-            "function":"FeatureAttributeCompleteness,
+            "function":"FeatureAttributeCompleteness",
             "feature": "amenity=clinic,doctors,hospital", 
             "attributes": {
                 "name": [], 
